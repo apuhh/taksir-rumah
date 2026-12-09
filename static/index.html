@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TaksirRumah – Estimasi Harga Rumah Jabodetabek</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M2 11 L12 3 L22 11 V21 H2 Z%27 fill=%27%23D9822B%27/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#13223A; --ink2:#2B3A52; --paper:#F6F3EC; --card:#FFFFFF;
+    --accent:#D9822B; --accent-soft:#F6E2CB; --teal:#1F7A6D; --teal-soft:#D5EAE5;
+    --muted:#5E6777; --line:#E3DDD0; --faint:#9A9384; --danger:#B4412E;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;font-size:15px}
+  header{background:var(--ink);color:#fff}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .top{display:flex;align-items:center;gap:14px;padding:18px 0}
+  .brand{font-size:22px;font-weight:700;letter-spacing:-.01em}
+  .tagline{color:#C6CFDD;font-size:14px;margin-top:2px}
+  .hero{padding:26px 0 70px}
+  .hero h1{margin:0 0 6px;font-size:30px;line-height:1.2;font-weight:700;max-width:640px}
+  .hero p{margin:0;color:#C6CFDD;max-width:620px;line-height:1.5}
+  main{margin-top:-46px;padding-bottom:40px}
+  .grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;align-items:start}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;box-shadow:0 6px 24px rgba(19,34,58,.06)}
+  .card h2{font-size:17px;margin:0 0 4px}
+  .card .sub{color:var(--muted);font-size:13.5px;margin:0 0 18px}
+  .section-label{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:18px 0 10px}
+  .section-label:first-of-type{margin-top:0}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+  .field label{display:block;font-size:12.5px;font-weight:600;color:var(--ink2);margin-bottom:5px}
+  .field label small{color:var(--faint);font-weight:500}
+  .field input,.field select{width:100%;border:1px solid #D9D3C6;border-radius:9px;padding:9px 11px;font-size:14.5px;
+    background:#fff;color:var(--ink);font-family:inherit;outline:none;transition:border-color .15s, box-shadow .15s}
+  .field input:focus,.field select:focus{border-color:var(--teal);box-shadow:0 0 0 3px var(--teal-soft)}
+  .field.invalid input,.field.invalid select{border-color:var(--danger)}
+  .unit{position:relative}
+  .unit span{position:absolute;right:11px;top:50%;transform:translateY(-50%);color:var(--faint);font-size:13px;pointer-events:none}
+  .unit input{padding-right:38px}
+  .toggle{margin-top:16px;background:none;border:none;color:var(--teal);font-weight:600;font-size:14px;cursor:pointer;padding:0;font-family:inherit}
+  .actions{margin-top:20px;display:flex;gap:10px}
+  .btn{flex:1;border:none;border-radius:10px;padding:13px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+  .btn.primary{background:var(--teal);color:#fff}
+  .btn.primary:hover{background:#196A5F}
+  .btn.primary:disabled{opacity:.6;cursor:wait}
+  .btn.ghost{flex:0 0 auto;background:#F1EEE6;color:var(--ink2);padding:13px 18px}
+  .err{color:var(--danger);font-size:13px;margin-top:10px}
+  .side{display:flex;flex-direction:column;gap:20px;position:sticky;top:20px}
+  .result{background:var(--ink);color:#fff;border:none}
+  .result .lbl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#F0B57A;font-weight:700}
+  .result .price{font-size:40px;font-weight:800;line-height:1.1;margin:8px 0 4px;letter-spacing:-.01em}
+  .result .full{color:#C6CFDD;font-size:14px}
+  .result .ringkas{margin-top:14px;padding-top:14px;border-top:1px solid #2C3D58;color:#DCE2EC;font-size:14px;line-height:1.5}
+  .result .note{margin-top:12px;color:#8E9AB0;font-size:12.5px;line-height:1.5}
+  .empty{color:#C6CFDD;line-height:1.55}
+  .empty b{color:#fff}
+  .spinner{width:28px;height:28px;border:3px solid #33486A;border-top-color:var(--accent);border-radius:50%;animation:spin .8s linear infinite;margin:10px 0}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .fi{display:flex;align-items:center;gap:10px;font-size:13.5px;margin-bottom:9px}
+  .fi .n{width:118px;flex:none;color:var(--ink2)}
+  .fi .bar{flex:1;height:9px;border-radius:5px;background:#F1EEE6;overflow:hidden}
+  .fi .bar i{display:block;height:100%;background:var(--accent);border-radius:5px}
+  .fi .v{width:44px;text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+  .stat{background:var(--paper);border-radius:10px;padding:10px 12px}
+  .stat b{display:block;font-size:18px}
+  .stat span{font-size:11.5px;color:var(--muted)}
+  footer{color:var(--faint);font-size:12.5px;text-align:center;padding:10px 0 30px}
+  @media (max-width:860px){.grid{grid-template-columns:1fr}.side{position:static}.hero h1{font-size:24px}}
+  @media (max-width:520px){.fields{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr}}
+  [v-cloak]{display:none}
+</style>
+</head>
+<body>
+<div id="app" v-cloak>
+  <header>
+    <div class="wrap">
+      <div class="top">
+        <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 11 L12 3 L22 11 V21 H2 Z" fill="#D9822B"/><rect x="9.5" y="14" width="5" height="7" fill="#13223A"/></svg>
+        <div>
+          <div class="brand">TaksirRumah</div>
+          <div class="tagline">Estimasi harga rumah Jabodetabek dengan Machine Learning</div>
+        </div>
+      </div>
+      <div class="hero">
+        <h1>Berapa harga wajar rumah ini?</h1>
+        <p>Isi spesifikasi dan lokasi rumah, lalu model Random Forest akan menaksir harganya berdasarkan {{ angka(info.jumlah_data) }} data rumah di Jabodetabek.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="grid">
+      <!-- FORM -->
+      <form class="card" @submit.prevent="hitung" novalidate>
+        <h2>Data rumah</h2>
+        <p class="sub">Kolom bertanda * wajib diisi. Kolom lain boleh dikosongkan.</p>
+
+        <div class="section-label">Lokasi</div>
+        <div class="fields">
+          <div class="field" :class="{invalid: cek && !f.city}">
+            <label>Kota *</label>
+            <select v-model="f.city" @change="f.district = ''">
+              <option value="" disabled>Pilih kota</option>
+              <option v-for="k in opsi.kota" :key="k.value" :value="k.value">{{ k.label }}</option>
+            </select>
+          </div>
+          <div class="field" :class="{invalid: cek && !f.district}">
+            <label>Kecamatan / area *</label>
+            <select v-model="f.district" :disabled="!f.city">
+              <option value="" disabled>{{ f.city ? 'Pilih kecamatan' : 'Pilih kota dulu' }}</option>
+              <option v-for="d in daftarKecamatan" :key="d.value" :value="d.value">{{ d.label }}</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="section-label">Ukuran dan ruangan</div>
+        <div class="fields">
+          <div class="field" :class="{invalid: cek && !(f.land_size_m2 > 0)}">
+            <label>Luas tanah *</label>
+            <div class="unit"><input type="number" min="1" v-model.number="f.land_size_m2" placeholder="contoh: 120"><span>m²</span></div>
+          </div>
+          <div class="field" :class="{invalid: cek && !(f.building_size_m2 > 0)}">
+            <label>Luas bangunan *</label>
+            <div class="unit"><input type="number" min="1" v-model.number="f.building_size_m2" placeholder="contoh: 90"><span>m²</span></div>
+          </div>
+          <div class="field" :class="{invalid: cek && !(f.bedrooms >= 1)}">
+            <label>Kamar tidur *</label>
+            <input type="number" min="1" max="10" v-model.number="f.bedrooms">
+          </div>
+          <div class="field" :class="{invalid: cek && !(f.bathrooms >= 1)}">
+            <label>Kamar mandi *</label>
+            <input type="number" min="1" max="10" v-model.number="f.bathrooms">
+          </div>
+          <div class="field">
+            <label>Jumlah lantai</label>
+            <input type="number" min="1" max="5" v-model.number="f.floors">
+          </div>
+          <div class="field">
+            <label>Carport</label>
+            <input type="number" min="0" max="10" v-model.number="f.carports">
+          </div>
+        </div>
+
+        <div class="section-label">Legalitas dan kondisi</div>
+        <div class="fields">
+          <div class="field">
+            <label>Sertifikat</label>
+            <select v-model="f.certificate">
+              <option :value="null">Tidak tahu</option>
+              <option v-for="o in opsi.sertifikat" :key="o.value" :value="o.value">{{ o.label }}</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Daya listrik</label>
+            <select v-model="f.electricity">
+              <option :value="null">Tidak tahu</option>
+              <option v-for="v in opsi.listrik" :key="v" :value="v">{{ angka(v) }} VA</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Kondisi rumah</label>
+            <select v-model="f.property_condition">
+              <option :value="null">Tidak tahu</option>
+              <option v-for="o in opsi.kondisi" :key="o.value" :value="o.value">{{ o.label }}</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Furnishing</label>
+            <select v-model="f.furnishing">
+              <option :value="null">Tidak tahu</option>
+              <option v-for="o in opsi.furnishing" :key="o.value" :value="o.value">{{ o.label }}</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="button" class="toggle" @click="detail = !detail">{{ detail ? '− Sembunyikan detail tambahan' : '+ Detail tambahan (opsional)' }}</button>
+        <div class="fields" v-if="detail" style="margin-top:12px">
+          <div class="field">
+            <label>Umur bangunan <small>(tahun)</small></label>
+            <input type="number" min="0" v-model.number="f.building_age" placeholder="kosongkan jika tidak tahu">
+          </div>
+          <div class="field">
+            <label>Garasi</label>
+            <input type="number" min="0" max="10" v-model.number="f.garages">
+          </div>
+          <div class="field">
+            <label>Kamar pembantu</label>
+            <input type="number" min="0" max="5" v-model.number="f.maid_bedrooms">
+          </div>
+          <div class="field">
+            <label>Kamar mandi pembantu</label>
+            <input type="number" min="0" max="5" v-model.number="f.maid_bathrooms">
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn primary" type="submit" :disabled="loading">{{ loading ? 'Menghitung…' : 'Hitung Estimasi' }}</button>
+          <button class="btn ghost" type="button" @click="reset">Reset</button>
+        </div>
+        <div class="err" v-if="pesanError">{{ pesanError }}</div>
+      </form>
+
+      <!-- HASIL -->
+      <div class="side">
+        <div class="card result">
+          <div class="lbl">Estimasi harga wajar</div>
+          <div v-if="loading"><div class="spinner"></div><div class="full">Model sedang menghitung…</div></div>
+          <template v-else-if="hasil">
+            <div class="price">{{ hasil.estimasi_teks }}</div>
+            <div class="full">{{ rupiah(hasil.estimasi_harga) }}</div>
+            <div class="ringkas">{{ ringkasan }}</div>
+            <div class="note">Perkiraan dari model {{ info.algoritma }}. Pada data uji, rata-rata selisih prediksi sekitar {{ desimal(info.mape_uji) }}% (MAPE). Gunakan sebagai patokan awal, bukan harga pasti.</div>
+          </template>
+          <p v-else class="empty" style="margin:10px 0 0">Isi data rumah di sebelah kiri, lalu klik <b>Hitung Estimasi</b>.</p>
+        </div>
+
+        <div class="card">
+          <h2>Tentang model</h2>
+          <p class="sub">Dilatih di Google Colab dengan dataset Daftar Harga Rumah Jabodetabek (Kaggle).</p>
+          <div class="stats">
+            <div class="stat"><b>{{ desimal(info.r2_uji, 3) }}</b><span>R² data uji</span></div>
+            <div class="stat"><b>{{ desimal(info.mape_uji) }}%</b><span>MAPE data uji</span></div>
+            <div class="stat"><b>{{ angka(info.jumlah_data) }}</b><span>data rumah</span></div>
+          </div>
+          <div class="section-label" style="margin-top:4px">Faktor paling berpengaruh</div>
+          <div class="fi" v-for="x in opsi.faktor_penting" :key="x.fitur">
+            <span class="n">{{ x.fitur }}</span>
+            <span class="bar"><i :style="{width: (x.persen / maxFaktor * 100) + '%'}"></i></span>
+            <span class="v">{{ desimal(x.persen) }}%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>Tugas Besar Machine Learning · Muhammad Hafiz · 202343501634 · R7U</footer>
+</div>
+
+<script src="/static/vue.global.prod.js"></script>
+<script>
+const kosong = () => ({
+  city: "", district: "", land_size_m2: null, building_size_m2: null,
+  bedrooms: 3, bathrooms: 2, floors: 1, carports: 1,
+  certificate: "shm - sertifikat hak milik", electricity: 2200,
+  property_condition: null, furnishing: null,
+  building_age: null, garages: 0, maid_bedrooms: 0, maid_bathrooms: 0,
+});
+
+Vue.createApp({
+  data() {
+    return { opsi: { kota: [], sertifikat: [], kondisi: [], furnishing: [], listrik: [], faktor_penting: [], model: {} },
+             f: kosong(), hasil: null, loading: false, cek: false, detail: false, pesanError: "" };
+  },
+  computed: {
+    info() { return this.opsi.model || {}; },
+    daftarKecamatan() {
+      const k = this.opsi.kota.find(x => x.value === this.f.city);
+      return k ? k.kecamatan : [];
+    },
+    maxFaktor() { return Math.max(1, ...this.opsi.faktor_penting.map(x => x.persen)); },
+    ringkasan() {
+      const kota = this.opsi.kota.find(x => x.value === this.f.city);
+      const kec = this.daftarKecamatan.find(x => x.value === this.f.district);
+      return `Rumah ${this.f.building_size_m2} m² di atas tanah ${this.f.land_size_m2} m², ` +
+             `${this.f.bedrooms} kamar tidur, ${this.f.bathrooms} kamar mandi, ` +
+             `di ${kec ? kec.label : "-"}, ${kota ? kota.label : "-"}.`;
+    },
+  },
+  methods: {
+    angka(v) { return v == null ? "-" : Number(v).toLocaleString("id-ID"); },
+    desimal(v, d = 1) { return v == null ? "-" : Number(v).toLocaleString("id-ID", { minimumFractionDigits: d, maximumFractionDigits: d }); },
+    rupiah(v) { return "Rp " + Math.round(v).toLocaleString("id-ID"); },
+    valid() {
+      const f = this.f;
+      return f.city && f.district && f.land_size_m2 > 0 && f.building_size_m2 > 0 && f.bedrooms >= 1 && f.bathrooms >= 1;
+    },
+    async hitung() {
+      this.cek = true; this.pesanError = "";
+      if (!this.valid()) { this.pesanError = "Lengkapi dulu kolom yang wajib diisi."; return; }
+      this.loading = true; this.hasil = null;
+      const body = { ...this.f };
+      for (const k of ["building_age", "electricity"]) if (body[k] === "" ) body[k] = null;
+      try {
+        const res = await fetch("/api/prediksi", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+        if (!res.ok) throw new Error((await res.json()).detail?.[0]?.msg || res.statusText);
+        this.hasil = await res.json();
+      } catch (e) {
+        this.pesanError = "Gagal menghitung: " + e.message;
+      } finally { this.loading = false; }
+    },
+    reset() { this.f = kosong(); this.hasil = null; this.cek = false; this.pesanError = ""; },
+  },
+  async mounted() {
+    try { this.opsi = await (await fetch("/api/opsi")).json(); }
+    catch (e) { this.pesanError = "Tidak bisa memuat data dari server. Pastikan app.py sedang berjalan."; }
+  },
+}).mount("#app");
+</script>
+</body>
+</html>

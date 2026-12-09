@@ -1,0 +1,1665 @@
+{
+ "kota": [
+  {
+   "value": "bekasi",
+   "label": "Bekasi",
+   "kecamatan": [
+    {
+     "value": "babelan",
+     "label": "Babelan"
+    },
+    {
+     "value": "bantar gebang",
+     "label": "Bantar Gebang"
+    },
+    {
+     "value": "bekasi",
+     "label": "Bekasi"
+    },
+    {
+     "value": "bekasi barat",
+     "label": "Bekasi Barat"
+    },
+    {
+     "value": "bekasi kota",
+     "label": "Bekasi Kota"
+    },
+    {
+     "value": "bekasi timur",
+     "label": "Bekasi Timur"
+    },
+    {
+     "value": "bekasi utara",
+     "label": "Bekasi Utara"
+    },
+    {
+     "value": "bintara",
+     "label": "Bintara"
+    },
+    {
+     "value": "caman",
+     "label": "Caman"
+    },
+    {
+     "value": "cibitung",
+     "label": "Cibitung"
+    },
+    {
+     "value": "cibubur",
+     "label": "Cibubur"
+    },
+    {
+     "value": "cikarang",
+     "label": "Cikarang"
+    },
+    {
+     "value": "cikarang selatan",
+     "label": "Cikarang Selatan"
+    },
+    {
+     "value": "cikunir",
+     "label": "Cikunir"
+    },
+    {
+     "value": "cimuning",
+     "label": "Cimuning"
+    },
+    {
+     "value": "duren jaya",
+     "label": "Duren Jaya"
+    },
+    {
+     "value": "duta harapan",
+     "label": "Duta Harapan"
+    },
+    {
+     "value": "galaxy",
+     "label": "Galaxy"
+    },
+    {
+     "value": "golden city",
+     "label": "Golden City"
+    },
+    {
+     "value": "grand wisata",
+     "label": "Grand Wisata"
+    },
+    {
+     "value": "harapan baru",
+     "label": "Harapan Baru"
+    },
+    {
+     "value": "harapan indah",
+     "label": "Harapan Indah"
+    },
+    {
+     "value": "harapan jaya",
+     "label": "Harapan Jaya"
+    },
+    {
+     "value": "harapan mulya",
+     "label": "Harapan Mulya"
+    },
+    {
+     "value": "jababeka",
+     "label": "Jababeka"
+    },
+    {
+     "value": "jaka sampurna",
+     "label": "Jaka Sampurna"
+    },
+    {
+     "value": "jaka setia",
+     "label": "Jaka Setia"
+    },
+    {
+     "value": "jati asih",
+     "label": "Jati Asih"
+    },
+    {
+     "value": "jati cempaka",
+     "label": "Jati Cempaka"
+    },
+    {
+     "value": "jati luhur",
+     "label": "Jati Luhur"
+    },
+    {
+     "value": "jati mekar",
+     "label": "Jati Mekar"
+    },
+    {
+     "value": "jati sari",
+     "label": "Jati Sari"
+    },
+    {
+     "value": "jatibening",
+     "label": "Jatibening"
+    },
+    {
+     "value": "jatikramat",
+     "label": "Jatikramat"
+    },
+    {
+     "value": "jatimakmur",
+     "label": "Jatimakmur"
+    },
+    {
+     "value": "jatimelati",
+     "label": "Jatimelati"
+    },
+    {
+     "value": "jatimurni",
+     "label": "Jatimurni"
+    },
+    {
+     "value": "jatiraden",
+     "label": "Jatiraden"
+    },
+    {
+     "value": "jatirangga",
+     "label": "Jatirangga"
+    },
+    {
+     "value": "jatiranggon",
+     "label": "Jatiranggon"
+    },
+    {
+     "value": "jatisampurna",
+     "label": "Jatisampurna"
+    },
+    {
+     "value": "jatiwaringin",
+     "label": "Jatiwaringin"
+    },
+    {
+     "value": "jatiwarna",
+     "label": "Jatiwarna"
+    },
+    {
+     "value": "kaliabang",
+     "label": "Kaliabang"
+    },
+    {
+     "value": "karang satria",
+     "label": "Karang Satria"
+    },
+    {
+     "value": "kayuringin jaya",
+     "label": "Kayuringin Jaya"
+    },
+    {
+     "value": "kebalen",
+     "label": "Kebalen"
+    },
+    {
+     "value": "kemang pratama",
+     "label": "Kemang Pratama"
+    },
+    {
+     "value": "komsen",
+     "label": "Komsen"
+    },
+    {
+     "value": "kranji",
+     "label": "Kranji"
+    },
+    {
+     "value": "margahayu",
+     "label": "Margahayu"
+    },
+    {
+     "value": "medan satria",
+     "label": "Medan Satria"
+    },
+    {
+     "value": "mustikajaya",
+     "label": "Mustikajaya"
+    },
+    {
+     "value": "mustikasari",
+     "label": "Mustikasari"
+    },
+    {
+     "value": "narogong",
+     "label": "Narogong"
+    },
+    {
+     "value": "pedurenan",
+     "label": "Pedurenan"
+    },
+    {
+     "value": "pejuang",
+     "label": "Pejuang"
+    },
+    {
+     "value": "pekayon",
+     "label": "Pekayon"
+    },
+    {
+     "value": "perwira",
+     "label": "Perwira"
+    },
+    {
+     "value": "pondok gede",
+     "label": "Pondok Gede"
+    },
+    {
+     "value": "pondok ungu",
+     "label": "Pondok Ungu"
+    },
+    {
+     "value": "pondokmelati",
+     "label": "Pondokmelati"
+    },
+    {
+     "value": "rawalumbu",
+     "label": "Rawalumbu"
+    },
+    {
+     "value": "satriajaya",
+     "label": "Satriajaya"
+    },
+    {
+     "value": "serang baru",
+     "label": "Serang Baru"
+    },
+    {
+     "value": "setu",
+     "label": "Setu"
+    },
+    {
+     "value": "summarecon bekasi",
+     "label": "Summarecon Bekasi"
+    },
+    {
+     "value": "tambun selatan",
+     "label": "Tambun Selatan"
+    },
+    {
+     "value": "tambun utara",
+     "label": "Tambun Utara"
+    },
+    {
+     "value": "tanah tinggi",
+     "label": "Tanah Tinggi"
+    },
+    {
+     "value": "tarumajaya",
+     "label": "Tarumajaya"
+    }
+   ]
+  },
+  {
+   "value": "bogor",
+   "label": "Bogor",
+   "kecamatan": [
+    {
+     "value": "babakan madang",
+     "label": "Babakan Madang"
+    },
+    {
+     "value": "bantar jati",
+     "label": "Bantar Jati"
+    },
+    {
+     "value": "baranangsiang",
+     "label": "Baranangsiang"
+    },
+    {
+     "value": "batutulis",
+     "label": "Batutulis"
+    },
+    {
+     "value": "bogor barat",
+     "label": "Bogor Barat"
+    },
+    {
+     "value": "bogor nirwana residence",
+     "label": "Bogor Nirwana Residence"
+    },
+    {
+     "value": "bojong",
+     "label": "Bojong"
+    },
+    {
+     "value": "bojong gede",
+     "label": "Bojong Gede"
+    },
+    {
+     "value": "bojong kulur",
+     "label": "Bojong Kulur"
+    },
+    {
+     "value": "bojongsari",
+     "label": "Bojongsari"
+    },
+    {
+     "value": "bukit sentul",
+     "label": "Bukit Sentul"
+    },
+    {
+     "value": "ciampea",
+     "label": "Ciampea"
+    },
+    {
+     "value": "ciangsana",
+     "label": "Ciangsana"
+    },
+    {
+     "value": "ciapus",
+     "label": "Ciapus"
+    },
+    {
+     "value": "ciawi",
+     "label": "Ciawi"
+    },
+    {
+     "value": "cibinong",
+     "label": "Cibinong"
+    },
+    {
+     "value": "cibubur",
+     "label": "Cibubur"
+    },
+    {
+     "value": "cibuluh",
+     "label": "Cibuluh"
+    },
+    {
+     "value": "cijeruk",
+     "label": "Cijeruk"
+    },
+    {
+     "value": "cikaret",
+     "label": "Cikaret"
+    },
+    {
+     "value": "cikeas",
+     "label": "Cikeas"
+    },
+    {
+     "value": "cilebut",
+     "label": "Cilebut"
+    },
+    {
+     "value": "cilendek",
+     "label": "Cilendek"
+    },
+    {
+     "value": "cilendek timur",
+     "label": "Cilendek Timur"
+    },
+    {
+     "value": "cileungsi",
+     "label": "Cileungsi"
+    },
+    {
+     "value": "cimahpar",
+     "label": "Cimahpar"
+    },
+    {
+     "value": "cimangu",
+     "label": "Cimangu"
+    },
+    {
+     "value": "ciomas",
+     "label": "Ciomas"
+    },
+    {
+     "value": "cipanas",
+     "label": "Cipanas"
+    },
+    {
+     "value": "ciparigi",
+     "label": "Ciparigi"
+    },
+    {
+     "value": "cipayung",
+     "label": "Cipayung"
+    },
+    {
+     "value": "ciseeng",
+     "label": "Ciseeng"
+    },
+    {
+     "value": "citaringgul",
+     "label": "Citaringgul"
+    },
+    {
+     "value": "citeureup",
+     "label": "Citeureup"
+    },
+    {
+     "value": "curug",
+     "label": "Curug"
+    },
+    {
+     "value": "dramaga",
+     "label": "Dramaga"
+    },
+    {
+     "value": "gunung putri",
+     "label": "Gunung Putri"
+    },
+    {
+     "value": "gunung sindur",
+     "label": "Gunung Sindur"
+    },
+    {
+     "value": "harjamukti",
+     "label": "Harjamukti"
+    },
+    {
+     "value": "jonggol",
+     "label": "Jonggol"
+    },
+    {
+     "value": "karang tengah",
+     "label": "Karang Tengah"
+    },
+    {
+     "value": "katulampa",
+     "label": "Katulampa"
+    },
+    {
+     "value": "kedung halang",
+     "label": "Kedung Halang"
+    },
+    {
+     "value": "kedungbadak",
+     "label": "Kedungbadak"
+    },
+    {
+     "value": "kedungwaringin",
+     "label": "Kedungwaringin"
+    },
+    {
+     "value": "kemang",
+     "label": "Kemang"
+    },
+    {
+     "value": "kota wisata",
+     "label": "Kota Wisata"
+    },
+    {
+     "value": "kranggan",
+     "label": "Kranggan"
+    },
+    {
+     "value": "laladon",
+     "label": "Laladon"
+    },
+    {
+     "value": "legenda wisata",
+     "label": "Legenda Wisata"
+    },
+    {
+     "value": "leuwinanggung",
+     "label": "Leuwinanggung"
+    },
+    {
+     "value": "limusnunggal",
+     "label": "Limusnunggal"
+    },
+    {
+     "value": "megamendung",
+     "label": "Megamendung"
+    },
+    {
+     "value": "mulyaharja",
+     "label": "Mulyaharja"
+    },
+    {
+     "value": "pabaton",
+     "label": "Pabaton"
+    },
+    {
+     "value": "pamoyanan",
+     "label": "Pamoyanan"
+    },
+    {
+     "value": "parung",
+     "label": "Parung"
+    },
+    {
+     "value": "parung panjang",
+     "label": "Parung Panjang"
+    },
+    {
+     "value": "pasir kuda",
+     "label": "Pasir Kuda"
+    },
+    {
+     "value": "pasirlaja",
+     "label": "Pasirlaja"
+    },
+    {
+     "value": "pasirmulya",
+     "label": "Pasirmulya"
+    },
+    {
+     "value": "puncak",
+     "label": "Puncak"
+    },
+    {
+     "value": "rancamaya",
+     "label": "Rancamaya"
+    },
+    {
+     "value": "rangga mekar",
+     "label": "Rangga Mekar"
+    },
+    {
+     "value": "rumpin",
+     "label": "Rumpin"
+    },
+    {
+     "value": "semplak",
+     "label": "Semplak"
+    },
+    {
+     "value": "sempur",
+     "label": "Sempur"
+    },
+    {
+     "value": "sentul",
+     "label": "Sentul"
+    },
+    {
+     "value": "sentul city",
+     "label": "Sentul City"
+    },
+    {
+     "value": "sindang barang",
+     "label": "Sindang Barang"
+    },
+    {
+     "value": "sukamaju",
+     "label": "Sukamaju"
+    },
+    {
+     "value": "sukaraja",
+     "label": "Sukaraja"
+    },
+    {
+     "value": "sukatani",
+     "label": "Sukatani"
+    },
+    {
+     "value": "tajur",
+     "label": "Tajur"
+    },
+    {
+     "value": "tajur halang",
+     "label": "Tajur Halang"
+    },
+    {
+     "value": "taman kencana",
+     "label": "Taman Kencana"
+    },
+    {
+     "value": "tamansari",
+     "label": "Tamansari"
+    },
+    {
+     "value": "tanah baru",
+     "label": "Tanah Baru"
+    },
+    {
+     "value": "tanah sareal",
+     "label": "Tanah Sareal"
+    },
+    {
+     "value": "tapos",
+     "label": "Tapos"
+    },
+    {
+     "value": "tegal gundi",
+     "label": "Tegal Gundi"
+    },
+    {
+     "value": "tegallega",
+     "label": "Tegallega"
+    },
+    {
+     "value": "tenjo",
+     "label": "Tenjo"
+    }
+   ]
+  },
+  {
+   "value": "depok",
+   "label": "Depok",
+   "kecamatan": [
+    {
+     "value": "beji",
+     "label": "Beji"
+    },
+    {
+     "value": "bojong sari",
+     "label": "Bojong Sari"
+    },
+    {
+     "value": "cibubur",
+     "label": "Cibubur"
+    },
+    {
+     "value": "cilangkap",
+     "label": "Cilangkap"
+    },
+    {
+     "value": "cilodong",
+     "label": "Cilodong"
+    },
+    {
+     "value": "cimanggis",
+     "label": "Cimanggis"
+    },
+    {
+     "value": "cinangka",
+     "label": "Cinangka"
+    },
+    {
+     "value": "cinere",
+     "label": "Cinere"
+    },
+    {
+     "value": "cipayung",
+     "label": "Cipayung"
+    },
+    {
+     "value": "cisalak",
+     "label": "Cisalak"
+    },
+    {
+     "value": "citayam",
+     "label": "Citayam"
+    },
+    {
+     "value": "depok ii",
+     "label": "Depok II"
+    },
+    {
+     "value": "gandul",
+     "label": "Gandul"
+    },
+    {
+     "value": "harjamukti",
+     "label": "Harjamukti"
+    },
+    {
+     "value": "kelapa dua",
+     "label": "Kelapa Dua"
+    },
+    {
+     "value": "krukut",
+     "label": "Krukut"
+    },
+    {
+     "value": "kukusan",
+     "label": "Kukusan"
+    },
+    {
+     "value": "limo",
+     "label": "Limo"
+    },
+    {
+     "value": "margonda",
+     "label": "Margonda"
+    },
+    {
+     "value": "pancoran mas",
+     "label": "Pancoran Mas"
+    },
+    {
+     "value": "pangkalan jati",
+     "label": "Pangkalan Jati"
+    },
+    {
+     "value": "rangkapanjaya",
+     "label": "Rangkapanjaya"
+    },
+    {
+     "value": "sawangan",
+     "label": "Sawangan"
+    },
+    {
+     "value": "sukatani",
+     "label": "Sukatani"
+    },
+    {
+     "value": "sukmajaya",
+     "label": "Sukmajaya"
+    },
+    {
+     "value": "tanah baru",
+     "label": "Tanah Baru"
+    },
+    {
+     "value": "tapos",
+     "label": "Tapos"
+    },
+    {
+     "value": "tirtajaya",
+     "label": "Tirtajaya"
+    }
+   ]
+  },
+  {
+   "value": "jakarta barat",
+   "label": "Jakarta Barat",
+   "kecamatan": [
+    {
+     "value": "angke",
+     "label": "Angke"
+    },
+    {
+     "value": "bojong indah",
+     "label": "Bojong Indah"
+    },
+    {
+     "value": "cengkareng",
+     "label": "Cengkareng"
+    },
+    {
+     "value": "citra garden",
+     "label": "Citra Garden"
+    },
+    {
+     "value": "daan mogot",
+     "label": "Daan Mogot"
+    },
+    {
+     "value": "duri kepa",
+     "label": "Duri Kepa"
+    },
+    {
+     "value": "duri kosambi",
+     "label": "Duri Kosambi"
+    },
+    {
+     "value": "green garden",
+     "label": "Green Garden"
+    },
+    {
+     "value": "green lake city",
+     "label": "Green Lake City"
+    },
+    {
+     "value": "green ville",
+     "label": "Green Ville"
+    },
+    {
+     "value": "intercon",
+     "label": "Intercon"
+    },
+    {
+     "value": "jelambar",
+     "label": "Jelambar"
+    },
+    {
+     "value": "joglo",
+     "label": "Joglo"
+    },
+    {
+     "value": "kalideres",
+     "label": "Kalideres"
+    },
+    {
+     "value": "kebon jeruk",
+     "label": "Kebon Jeruk"
+    },
+    {
+     "value": "kedoya utara",
+     "label": "Kedoya Utara"
+    },
+    {
+     "value": "kembangan",
+     "label": "Kembangan"
+    },
+    {
+     "value": "kembangan selatan",
+     "label": "Kembangan Selatan"
+    },
+    {
+     "value": "kota bambu utara",
+     "label": "Kota Bambu Utara"
+    },
+    {
+     "value": "mangga besar",
+     "label": "Mangga Besar"
+    },
+    {
+     "value": "meruya",
+     "label": "Meruya"
+    },
+    {
+     "value": "metland puri",
+     "label": "Metland Puri"
+    },
+    {
+     "value": "metro permata",
+     "label": "Metro Permata"
+    },
+    {
+     "value": "palmerah",
+     "label": "Palmerah"
+    },
+    {
+     "value": "permata buana",
+     "label": "Permata Buana"
+    },
+    {
+     "value": "pos pengumben",
+     "label": "Pos Pengumben"
+    },
+    {
+     "value": "puri indah",
+     "label": "Puri Indah"
+    },
+    {
+     "value": "puri mansion",
+     "label": "Puri Mansion"
+    },
+    {
+     "value": "puri media",
+     "label": "Puri Media"
+    },
+    {
+     "value": "sunrise garden",
+     "label": "Sunrise Garden"
+    },
+    {
+     "value": "taman meruya",
+     "label": "Taman Meruya"
+    },
+    {
+     "value": "taman palem",
+     "label": "Taman Palem"
+    },
+    {
+     "value": "taman ratu",
+     "label": "Taman Ratu"
+    },
+    {
+     "value": "tamansari",
+     "label": "Tamansari"
+    },
+    {
+     "value": "tambora",
+     "label": "Tambora"
+    },
+    {
+     "value": "tanjung duren",
+     "label": "Tanjung Duren"
+    },
+    {
+     "value": "tomang",
+     "label": "Tomang"
+    }
+   ]
+  },
+  {
+   "value": "jakarta pusat",
+   "label": "Jakarta Pusat",
+   "kecamatan": [
+    {
+     "value": "bendungan hilir",
+     "label": "Bendungan Hilir"
+    },
+    {
+     "value": "cempaka putih",
+     "label": "Cempaka Putih"
+    },
+    {
+     "value": "kemayoran",
+     "label": "Kemayoran"
+    },
+    {
+     "value": "menteng atas",
+     "label": "Menteng Atas"
+    },
+    {
+     "value": "pasar baru",
+     "label": "Pasar Baru"
+    },
+    {
+     "value": "petojo",
+     "label": "Petojo"
+    },
+    {
+     "value": "senen",
+     "label": "Senen"
+    },
+    {
+     "value": "sumur batu",
+     "label": "Sumur Batu"
+    }
+   ]
+  },
+  {
+   "value": "jakarta selatan",
+   "label": "Jakarta Selatan",
+   "kecamatan": [
+    {
+     "value": "ampera",
+     "label": "Ampera"
+    },
+    {
+     "value": "bangka",
+     "label": "Bangka"
+    },
+    {
+     "value": "bintaro",
+     "label": "Bintaro"
+    },
+    {
+     "value": "ciganjur",
+     "label": "Ciganjur"
+    },
+    {
+     "value": "cilandak",
+     "label": "Cilandak"
+    },
+    {
+     "value": "cinere",
+     "label": "Cinere"
+    },
+    {
+     "value": "cipete",
+     "label": "Cipete"
+    },
+    {
+     "value": "duren tiga",
+     "label": "Duren Tiga"
+    },
+    {
+     "value": "fatmawati",
+     "label": "Fatmawati"
+    },
+    {
+     "value": "gandaria",
+     "label": "Gandaria"
+    },
+    {
+     "value": "jagakarsa",
+     "label": "Jagakarsa"
+    },
+    {
+     "value": "jati padang",
+     "label": "Jati Padang"
+    },
+    {
+     "value": "kalibata",
+     "label": "Kalibata"
+    },
+    {
+     "value": "kebagusan",
+     "label": "Kebagusan"
+    },
+    {
+     "value": "kebayoran baru",
+     "label": "Kebayoran Baru"
+    },
+    {
+     "value": "kebayoran lama",
+     "label": "Kebayoran Lama"
+    },
+    {
+     "value": "kemang",
+     "label": "Kemang"
+    },
+    {
+     "value": "lebak bulus",
+     "label": "Lebak Bulus"
+    },
+    {
+     "value": "mampang prapatan",
+     "label": "Mampang Prapatan"
+    },
+    {
+     "value": "pancoran",
+     "label": "Pancoran"
+    },
+    {
+     "value": "pasar minggu",
+     "label": "Pasar Minggu"
+    },
+    {
+     "value": "pejaten",
+     "label": "Pejaten"
+    },
+    {
+     "value": "pengadegan",
+     "label": "Pengadegan"
+    },
+    {
+     "value": "permata hijau",
+     "label": "Permata Hijau"
+    },
+    {
+     "value": "pondok indah",
+     "label": "Pondok Indah"
+    },
+    {
+     "value": "radio dalam",
+     "label": "Radio Dalam"
+    },
+    {
+     "value": "ragunan",
+     "label": "Ragunan"
+    },
+    {
+     "value": "sektor 3a-bintaro",
+     "label": "Sektor 3A-Bintaro"
+    },
+    {
+     "value": "senayan",
+     "label": "Senayan"
+    },
+    {
+     "value": "senopati",
+     "label": "Senopati"
+    },
+    {
+     "value": "tanah kusir",
+     "label": "Tanah Kusir"
+    },
+    {
+     "value": "tanjung barat",
+     "label": "Tanjung Barat"
+    },
+    {
+     "value": "tb simatupang",
+     "label": "Tb Simatupang"
+    },
+    {
+     "value": "tebet",
+     "label": "Tebet"
+    }
+   ]
+  },
+  {
+   "value": "jakarta timur",
+   "label": "Jakarta Timur",
+   "kecamatan": [
+    {
+     "value": "cakung",
+     "label": "Cakung"
+    },
+    {
+     "value": "cawang",
+     "label": "Cawang"
+    },
+    {
+     "value": "cibubur",
+     "label": "Cibubur"
+    },
+    {
+     "value": "cipinang",
+     "label": "Cipinang"
+    },
+    {
+     "value": "ciracas",
+     "label": "Ciracas"
+    },
+    {
+     "value": "duren sawit",
+     "label": "Duren Sawit"
+    },
+    {
+     "value": "jatinegara",
+     "label": "Jatinegara"
+    },
+    {
+     "value": "jatiwaringin",
+     "label": "Jatiwaringin"
+    },
+    {
+     "value": "kayu putih",
+     "label": "Kayu Putih"
+    },
+    {
+     "value": "kramat jati",
+     "label": "Kramat Jati"
+    },
+    {
+     "value": "lubang buaya",
+     "label": "Lubang Buaya"
+    },
+    {
+     "value": "matraman",
+     "label": "Matraman"
+    },
+    {
+     "value": "pasar rebo",
+     "label": "Pasar Rebo"
+    },
+    {
+     "value": "pinang ranti",
+     "label": "Pinang Ranti"
+    },
+    {
+     "value": "pondok bambu",
+     "label": "Pondok Bambu"
+    },
+    {
+     "value": "pondok kelapa",
+     "label": "Pondok Kelapa"
+    },
+    {
+     "value": "pulo gadung",
+     "label": "Pulo Gadung"
+    },
+    {
+     "value": "pulomas",
+     "label": "Pulomas"
+    },
+    {
+     "value": "raffles hills",
+     "label": "Raffles Hills"
+    },
+    {
+     "value": "rawamangun",
+     "label": "Rawamangun"
+    },
+    {
+     "value": "utan kayu",
+     "label": "Utan Kayu"
+    }
+   ]
+  },
+  {
+   "value": "jakarta utara",
+   "label": "Jakarta Utara",
+   "kecamatan": [
+    {
+     "value": "kelapa gading",
+     "label": "Kelapa Gading"
+    },
+    {
+     "value": "koja",
+     "label": "Koja"
+    },
+    {
+     "value": "muara karang",
+     "label": "Muara Karang"
+    },
+    {
+     "value": "pantai indah kapuk",
+     "label": "Pantai Indah Kapuk"
+    },
+    {
+     "value": "pantai mutiara",
+     "label": "Pantai Mutiara"
+    },
+    {
+     "value": "pluit",
+     "label": "Pluit"
+    },
+    {
+     "value": "sunter",
+     "label": "Sunter"
+    },
+    {
+     "value": "taman grisenda",
+     "label": "Taman Grisenda"
+    },
+    {
+     "value": "tanjung priok",
+     "label": "Tanjung Priok"
+    }
+   ]
+  },
+  {
+   "value": "tangerang",
+   "label": "Tangerang",
+   "kecamatan": [
+    {
+     "value": "alam sutera",
+     "label": "Alam Sutera"
+    },
+    {
+     "value": "babakan",
+     "label": "Babakan"
+    },
+    {
+     "value": "bakti jaya",
+     "label": "Bakti Jaya"
+    },
+    {
+     "value": "balaraja",
+     "label": "Balaraja"
+    },
+    {
+     "value": "banjar wijaya",
+     "label": "Banjar Wijaya"
+    },
+    {
+     "value": "batu ceper",
+     "label": "Batu Ceper"
+    },
+    {
+     "value": "benda",
+     "label": "Benda"
+    },
+    {
+     "value": "bitung",
+     "label": "Bitung"
+    },
+    {
+     "value": "bsd",
+     "label": "BSD"
+    },
+    {
+     "value": "bsd anggrek loka",
+     "label": "BSD Anggrek Loka"
+    },
+    {
+     "value": "bsd avani",
+     "label": "BSD Avani"
+    },
+    {
+     "value": "bsd bukit golf",
+     "label": "BSD Bukit Golf"
+    },
+    {
+     "value": "bsd city",
+     "label": "BSD City"
+    },
+    {
+     "value": "bsd de park",
+     "label": "BSD De Park"
+    },
+    {
+     "value": "bsd delatinos",
+     "label": "BSD Delatinos"
+    },
+    {
+     "value": "bsd duta bintaro",
+     "label": "BSD Duta Bintaro"
+    },
+    {
+     "value": "bsd eminent",
+     "label": "BSD Eminent"
+    },
+    {
+     "value": "bsd foresta",
+     "label": "BSD Foresta"
+    },
+    {
+     "value": "bsd giri loka",
+     "label": "BSD Giri Loka"
+    },
+    {
+     "value": "bsd graha raya",
+     "label": "BSD Graha Raya"
+    },
+    {
+     "value": "bsd green cove",
+     "label": "BSD Green Cove"
+    },
+    {
+     "value": "bsd green wich",
+     "label": "BSD Green Wich"
+    },
+    {
+     "value": "bsd griya loka",
+     "label": "BSD Griya Loka"
+    },
+    {
+     "value": "bsd kencana loka",
+     "label": "BSD Kencana Loka"
+    },
+    {
+     "value": "bsd nusaloka",
+     "label": "BSD Nusaloka"
+    },
+    {
+     "value": "bsd provance parkland",
+     "label": "BSD Provance Parkland"
+    },
+    {
+     "value": "bsd puspita loka",
+     "label": "BSD Puspita Loka"
+    },
+    {
+     "value": "bsd residence one",
+     "label": "BSD Residence One"
+    },
+    {
+     "value": "bsd sevilla",
+     "label": "BSD Sevilla"
+    },
+    {
+     "value": "bsd taman giri loka",
+     "label": "BSD Taman Giri Loka"
+    },
+    {
+     "value": "bsd telaga golf",
+     "label": "BSD Telaga Golf"
+    },
+    {
+     "value": "bsd the green",
+     "label": "BSD The Green"
+    },
+    {
+     "value": "bsd the icon",
+     "label": "BSD The Icon"
+    },
+    {
+     "value": "ciater",
+     "label": "Ciater"
+    },
+    {
+     "value": "cibodas",
+     "label": "Cibodas"
+    },
+    {
+     "value": "cihuni",
+     "label": "Cihuni"
+    },
+    {
+     "value": "cikokol",
+     "label": "Cikokol"
+    },
+    {
+     "value": "cikupa",
+     "label": "Cikupa"
+    },
+    {
+     "value": "cikupa citra raya",
+     "label": "Cikupa Citra Raya"
+    },
+    {
+     "value": "ciledug",
+     "label": "Ciledug"
+    },
+    {
+     "value": "cimone",
+     "label": "Cimone"
+    },
+    {
+     "value": "cipadu",
+     "label": "Cipadu"
+    },
+    {
+     "value": "cipondoh",
+     "label": "Cipondoh"
+    },
+    {
+     "value": "cireundeu",
+     "label": "Cireundeu"
+    },
+    {
+     "value": "cisauk",
+     "label": "Cisauk"
+    },
+    {
+     "value": "curug",
+     "label": "Curug"
+    },
+    {
+     "value": "duta garden",
+     "label": "Duta Garden"
+    },
+    {
+     "value": "gading serpong",
+     "label": "Gading Serpong"
+    },
+    {
+     "value": "gading serpong andalucia",
+     "label": "Gading Serpong Andalucia"
+    },
+    {
+     "value": "gading serpong il lago",
+     "label": "Gading Serpong Il Lago"
+    },
+    {
+     "value": "gading serpong l agricola",
+     "label": "Gading Serpong L Agricola"
+    },
+    {
+     "value": "gading serpong pondok hijau golf",
+     "label": "Gading Serpong Pondok Hijau Golf"
+    },
+    {
+     "value": "gading serpong samara village",
+     "label": "Gading Serpong Samara Village"
+    },
+    {
+     "value": "gading serpong scientia garden",
+     "label": "Gading Serpong Scientia Garden"
+    },
+    {
+     "value": "gading serpong the spring",
+     "label": "Gading Serpong The Spring"
+    },
+    {
+     "value": "graha raya",
+     "label": "Graha Raya"
+    },
+    {
+     "value": "jatake",
+     "label": "Jatake"
+    },
+    {
+     "value": "jelupang",
+     "label": "Jelupang"
+    },
+    {
+     "value": "jombang",
+     "label": "Jombang"
+    },
+    {
+     "value": "karang tengah",
+     "label": "Karang Tengah"
+    },
+    {
+     "value": "karawaci",
+     "label": "Karawaci"
+    },
+    {
+     "value": "kelapa dua",
+     "label": "Kelapa Dua"
+    },
+    {
+     "value": "kreo",
+     "label": "Kreo"
+    },
+    {
+     "value": "kresek",
+     "label": "Kresek"
+    },
+    {
+     "value": "larangan",
+     "label": "Larangan"
+    },
+    {
+     "value": "lengkong kulon",
+     "label": "Lengkong Kulon"
+    },
+    {
+     "value": "lippo karawaci",
+     "label": "Lippo Karawaci"
+    },
+    {
+     "value": "metro permata",
+     "label": "Metro Permata"
+    },
+    {
+     "value": "modernland",
+     "label": "Modernland"
+    },
+    {
+     "value": "pagedangan",
+     "label": "Pagedangan"
+    },
+    {
+     "value": "panongan",
+     "label": "Panongan"
+    },
+    {
+     "value": "parigi",
+     "label": "Parigi"
+    },
+    {
+     "value": "pasar kemis",
+     "label": "Pasar Kemis"
+    },
+    {
+     "value": "pengasinan",
+     "label": "Pengasinan"
+    },
+    {
+     "value": "pesanggrahan",
+     "label": "Pesanggrahan"
+    },
+    {
+     "value": "pinang",
+     "label": "Pinang"
+    },
+    {
+     "value": "pondok benda",
+     "label": "Pondok Benda"
+    },
+    {
+     "value": "pondok betung",
+     "label": "Pondok Betung"
+    },
+    {
+     "value": "pondok cabe",
+     "label": "Pondok Cabe"
+    },
+    {
+     "value": "poris",
+     "label": "Poris"
+    },
+    {
+     "value": "rajeg",
+     "label": "Rajeg"
+    },
+    {
+     "value": "rawakalong",
+     "label": "Rawakalong"
+    },
+    {
+     "value": "rempoa",
+     "label": "Rempoa"
+    },
+    {
+     "value": "sepatan",
+     "label": "Sepatan"
+    },
+    {
+     "value": "serua",
+     "label": "Serua"
+    },
+    {
+     "value": "sindang jaya",
+     "label": "Sindang Jaya"
+    },
+    {
+     "value": "sudimara",
+     "label": "Sudimara"
+    },
+    {
+     "value": "sutera onix alam sutera",
+     "label": "Sutera Onix Alam Sutera"
+    },
+    {
+     "value": "sutera sitara alam sutera",
+     "label": "Sutera Sitara Alam Sutera"
+    },
+    {
+     "value": "tajur",
+     "label": "Tajur"
+    },
+    {
+     "value": "tanah tinggi",
+     "label": "Tanah Tinggi"
+    },
+    {
+     "value": "tangerang kota",
+     "label": "Tangerang Kota"
+    },
+    {
+     "value": "tigaraksa",
+     "label": "Tigaraksa"
+    }
+   ]
+  }
+ ],
+ "sertifikat": [
+  {
+   "value": "shm - sertifikat hak milik",
+   "label": "SHM (Sertifikat Hak Milik)"
+  },
+  {
+   "value": "hgb - hak guna bangunan",
+   "label": "HGB (Hak Guna Bangunan)"
+  },
+  {
+   "value": "lainnya (ppjb,girik,adat,dll)",
+   "label": "Lainnya (PPJB, girik, adat)"
+  }
+ ],
+ "kondisi": [
+  {
+   "value": "baru",
+   "label": "Baru"
+  },
+  {
+   "value": "bagus sekali",
+   "label": "Bagus Sekali"
+  },
+  {
+   "value": "bagus",
+   "label": "Bagus"
+  },
+  {
+   "value": "sudah renovasi",
+   "label": "Sudah Renovasi"
+  },
+  {
+   "value": "butuh renovasi",
+   "label": "Butuh Renovasi"
+  }
+ ],
+ "furnishing": [
+  {
+   "value": "unfurnished",
+   "label": "Unfurnished"
+  },
+  {
+   "value": "semi furnished",
+   "label": "Semi Furnished"
+  },
+  {
+   "value": "furnished",
+   "label": "Furnished"
+  }
+ ],
+ "listrik": [
+  900,
+  1300,
+  2200,
+  3300,
+  3500,
+  4400,
+  5500,
+  6600,
+  7700,
+  11000,
+  13200,
+  16500
+ ],
+ "model": {
+  "algoritma": "Random Forest Regression",
+  "jumlah_data": 3077,
+  "r2_uji": 0.796,
+  "mape_uji": 23.7,
+  "mae_uji_juta": 677
+ }
+}
